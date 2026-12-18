@@ -1,0 +1,5 @@
+addim,evvel_setir,sonra_setir,tesir_eden_setir,sebeb
+inspect_raw,0,0,0,Ilkin yoxlama ve struktur analizi
+normalize_city,0,0,0,Seher adlarinin normallasdirilmasi
+merge_customers,0,0,0,Validate ve indicator ile birlesdirme
+polars_lazy_query,0,59779,0,Polars lazy API ile yoxlama
